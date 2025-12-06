@@ -1,0 +1,93 @@
+
+/* tags input */
+.tags-container {
+    border: 1px solid var(--border-color);
+    padding: 5px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    min-height: 45px;
+}
+
+.tags-container input[data-name] {
+    display: inline-block;
+    border-color: transparent;
+    width: auto;
+    padding: 5px;
+}
+
+.tags-container .tag {
+    background-color: var(--first-color-alt);
+    color: var(--text-white);
+    padding: 5px 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    transition: 0.1s;
+}
+
+.tags-container .tag.danger {
+    background-color: #dc3545;
+    color: var(--white);
+}
+
+.tags-container .tag.pull {
+    animation-name: tagPull;
+  animation-duration: 0.3s;
+}
+
+@keyframes tagPull {
+    0% {
+        transform: rotate(10deg);
+    }
+
+    20% {
+        transform: rotate(-10deg);
+    }
+
+    40% {
+        transform: rotate(10deg);
+    }
+
+    60% {
+        transform: rotate(-10deg);
+    }
+
+    80% {
+        transform: rotate(10deg);
+    }
+
+    100% {
+        transform: rotate(-10deg);
+    }
+
+}
+
+.tags-container .tag span {
+    cursor: pointer;
+    font-weight: bold;
+    transition: color background-color 0.3s;
+    border-radius: 50%;
+    overflow: hidden;
+    width: 12px;
+  height: 12px;
+  font-size: 12px;
+  line-height: 9px;
+  text-align: center;
+}
+
+.tags-container .tag span:hover {
+    color: white;
+    background-color: #dc3545;
+}
+
+.tags-container input {
+    border: 0;
+    outline: 0;
+    flex: 1;
+    min-width: 100px;
+}

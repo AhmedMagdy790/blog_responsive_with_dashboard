@@ -1,0 +1,231 @@
+
+/*--------------------------*\
+ # HEADER
+/*--------------------------*/
+
+.header {
+    background-color: var(--bg-color-white);
+    box-shadow: var(--box-shadow);
+    padding: 20px;
+    /* position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 99999999;
+    transition: .3s; */
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.user-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-info .dropdown .dropdown-list {
+    top: 65px;
+    border-radius: 12px;
+}
+
+.user-info .dropdown .dropdown-list .dropdwon-link {
+    padding: 12px 15px;
+}
+
+.user-info .icon {
+    overflow: hidden;
+    border-radius: 50%;
+    width: 60px;
+}
+
+.user-notification i {
+    font-size: 24px;
+}
+
+.dashboard-setting {
+    color: var(--text-color);
+    font-size: 24px;
+}
+
+/* Right Sidbar */
+.right-sidbar {
+    position: fixed;
+    top: 0;
+    padding: 20px;
+    width: 315px;
+    height: 100%;
+    box-shadow: var(--box-shadow);
+    background-color: var(--bg-color-white);
+    right: -350px;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 9999999;
+}
+
+.right-sidbar.show {
+    visibility: visible;
+    opacity: 1;
+    right: 0;
+}
+
+
+.right-sidbar .dropdown.show .btn-toggler {
+    border-radius: 6px;
+     border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+        background-color: var(--dark-blue-hover);
+}
+
+.right-sidbar .dropdown .dropdown-list {
+    position: relative;
+    box-shadow: unset;
+    padding: 10px;
+    border-radius: 6px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    transition: 0.3s;
+}
+
+.right-sidbar .dropdown .dropdwon-item {
+    border-radius: 6px;
+}
+
+.right-sidbar .dropdown .dropdwon-item:hover {
+    
+}
+
+.right-sidbar .dropdown .dropdwon-item a {
+    padding: 13px 20px;
+} 
+
+#close-right-sidbar {
+    font-size: 30px;
+    padding: 2px;
+    line-height: 1;
+}
+
+.right-sidbar .head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 0;
+    border-bottom: var(--border-light);
+}
+
+.right-sidbar .head .icon {
+    border-radius: 50%;
+    width: 50px;
+    overflow: hidden;
+}
+
+.right-sidbar .menu {
+    padding: 15px 0;
+}
+
+.right-sidbar .menu .item {
+    margin-bottom: 5px;
+}
+
+.right-sidbar .btn-toggler {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 6px;
+    color: var(--text-color);
+}
+
+.right-sidbar .menu .dropdown.show .btn-toggler{
+    color: var(--text-white);
+}
+
+.right-sidbar .btn-toggler:hover i,
+.right-sidbar .btn-toggler:hover {
+        color: var(--text-white);
+
+}
+.right-sidbar .btn-toggler i {
+    font-size: 20px;
+}
+
+
+.right-sidbar .menu .item .dropdown {
+    width: 100%;
+}
+
+
+
+.right-sidbar .btn-toggler:hover{
+    background-color: var(--dark-blue-hover);
+}
+
+/*--------------------------*\
+ # profile
+/*--------------------------*/
+
+.profile_info-user {
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.left-side {
+    width: 30%;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.left-side .image {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.left-side .image img {
+    width: 120px;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.left-side .username {
+    margin-bottom: 20px;
+}
+
+.right-side {
+    width: 70%;
+    padding: 0;
+}
+
+.right-side textarea {
+    min-height: 160px;
+    max-height: 300px;
+    resize: vertical
+}
+
+.right-side .label.icon {
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* general settings */
+.general-settings textarea {
+    min-height: 160px;
+      max-height: 300px;
+      resize: vertical;
+}
+
+

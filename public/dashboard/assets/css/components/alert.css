@@ -1,0 +1,27 @@
+
+/* Alert */
+.alert {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border: 1px solid transparent;
+}
+
+.alert-success {
+  color: #28a745;
+  background-color: #dbffe3;
+  border-color: #d0ffdb;
+}
+
+.alert-warning {
+  color: #ffc107;
+  background-color: #fff7de;
+  border-color: #fff3cd;
+}
+
+.alert-danger {
+  color: #721c24;
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+}
+

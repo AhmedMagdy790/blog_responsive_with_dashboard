@@ -1,0 +1,116 @@
+
+/*--------------------------*\
+ # Login
+/*--------------------------*/
+.forgot-password,
+.login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.login-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.main-forgot-password,
+.main-login {
+
+}
+
+.main-login .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.forgot-password .card-box,
+.login .card-box {
+    padding-bottom: 30px;
+    min-width: 350px;
+    max-width: 350px;
+}
+
+.card-box_content .btn {
+    width: 100%;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.header-login {
+    margin-bottom: 50px;
+    background-color: var(--white);
+}
+
+.login-menu a {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.forgot {
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.forgot a {
+    color: var(--text-color);
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.login-link {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.errors-message {
+
+}
+
+/*--------------------------*\
+ # Header page
+/*--------------------------*/
+
+.page-header {
+   margin-bottom: 20px;
+}
+
+.page-header_right .title {
+    margin-bottom: 10px;
+}
+
+.page-header_right .breadcrumb-item a {
+    color: inherit;
+}
+
+
+@media screen and (max-width: 768px)  {
+    .profile_info-user {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .left-side,
+    .right-side {
+        width: 100%;
+    }
+    
+}

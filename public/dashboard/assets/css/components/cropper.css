@@ -1,0 +1,27 @@
+#cropper-container-model {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,0,0, 0.3);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    z-index: 999999999999;
+}
+
+#cropper-container-model.show {
+    display: flex;
+}
+
+#imageCropperContainer {
+    max-width: 500px;
+    max-height: 500px;
+    margin-bottom: 50px;
+}
+
+.controll-cropper {
+    background-color: white;
+    padding: 10px;
+}

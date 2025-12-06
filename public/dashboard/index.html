@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!--============ Box Icons ============-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/boxicons.min.css"
+        integrity="sha512-pVCM5+SN2+qwj36KonHToF2p1oIvoU3bsqxphdOIWMYmgr4ZqD3t5DjKvvetKhXGc/ZG5REYTT6ltKfExEei/Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!--============ Font futura ============-->
+    <link href="https://fonts.cdnfonts.com/css/futura-pt" rel="stylesheet">
+    
+
+    <!--============ Styles ============-->
+    <link rel="stylesheet" href="assets/css/main.css">
+
+</head>
+
+<body class="dar">
+
+    <!--============ Header ============-->
+    <header class="header">
+        <div class="container">
+
+            <div class="header-left">
+                <div class="user-info">
+                    <div class="icon">
+                        <img src="https://dummyimage.com/100x100/dddddd" alt="">
+                    </div>
+    
+                    <div class="dropdown">
+                        <button class="user-name btn-toggler">Admin</button>
+    
+                        <div class="dropdown-list">
+                            <div class="dropdwon-item">
+                                <a href="#">profile</a>
+                            </div>
+                             <div class="dropdwon-item">
+                                <a href="#">Setting</a>
+                            </div>
+                             <div class="dropdwon-item">
+                                <a href="#">logout</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dark-mode">
+                        <button id="toggler-dark-mod">dark</button>
+                    </div>
+    
+                </div>
+    
+                <div class="user-notification">
+                    <div class="dropdown no-arrow">
+                        <button type="button" class="dropdown-btn icon"><i class='bx  bx-bell'></i> </button>
+                        <div class="dropdown-list">
+                            <div class="dropdwon-item">
+                                <div class="notifc-info">
+                                    <div class="img">
+                                        <img src="https://dummyimage.com/100x100/dddddd" alt="">
+                                    </div>
+                                    <div class="notifc-detils">
+                                        <h3>lorem</h3>
+                                        <p>Lorem ipsum dolor sit amet.</p>
+                                    </div>
+                                </div>
+                                  <div class="notifc-info">
+                                    <div class="img">
+                                        <img src="https://dummyimage.com/100x100/dddddd" alt="">
+                                    </div>
+                                    <div class="notifc-detils">
+                                        <h3>lorem</h3>
+                                        <p>Lorem ipsum dolor sit amet.</p>
+                                    </div>
+                                </div>
+                                  <div class="notifc-info">
+                                    <div class="img">
+                                        <img src="https://dummyimage.com/100x100/dddddd" alt="">
+                                    </div>
+                                    <div class="notifc-detils">
+                                        <h3>lorem</h3>
+                                        <p>Lorem ipsum dolor sit amet.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-setting">
+                    <a href=""><i class='bx  bx-cog'></i>  </a>
+                </div>
+
+            </div>
+
+            <button id="menu-burger-sidbar" type="button" class="menu-burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+
+        </div>
+    </header>
+
+    <!--============ Right Sidbar ============-->
+    <div id="right-sidbar" class="right-sidbar">
+        <div class="close">
+            <button type="button" id="close-right-sidbar"><i class="bx bx-x"></i></button>
+        </div>
+        <div class="head">
+            <div class="icon">
+                <img src="https://dummyimage.com/100x100/dddddd" alt="">
+            </div>
+            <h3>By Admin</h3>
+        </div>
+        <div class="menu">
+                <div class="item">
+                    <a class="btn-toggler" href="#">
+                        <i class="bx bx-home"></i>
+                        Home
+                    </a>
+                </div>
+                  <div class="item">
+                    <a class="btn-toggler" href="#">
+                        <i class="bx bx-home"></i>
+                        Home
+                    </a>
+                </div>
+                <div class="item">
+                    <div class="dropdown">
+                        <button class="btn-toggler">Admin</button>
+    
+                        <div class="dropdown-list not-close">
+                            <div class="dropdwon-item">
+                                <a href="#">profile</a>
+                            </div>
+                             <div class="dropdwon-item">
+                                <a href="#">Setting</a>
+                            </div>
+                             <div class="dropdwon-item">
+                                <a href="#">logout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <div class="item">
+                    <a class="btn-toggler" href="#">
+                        <i class="bx bx-home"></i>
+                        Home
+                    </a>
+                </div>
+                  <div class="item">
+                    <div class="dropdown">
+                        <button class="btn-toggler"><i class="bx bx-home"></i> Admin</button>
+    
+                        <div class="dropdown-list">
+                            <div class="dropdwon-item">
+                                <a href="#">profile</a>
+                            </div>
+                             <div class="dropdwon-item">
+                                <a href="#">Setting</a>
+                            </div>
+                             <div class="dropdwon-item">
+                                <a href="#">logout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <div class="item">
+                    <a class="btn-toggler" href="#">
+                        <i class="bx bx-home"></i>
+                        Home
+                    </a>
+                </div>
+        </div>
+    </div>
+
+
+    <!--============ Main ============-->
+    <main>
+        <div class="container">
+            <div class="content-page">
+                <div class="page-header card-box">
+                    <div class="page-header_right">
+                        <h2 class="title">Dashboard</h2>
+                        <ul class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="">Home</a></li>
+                            <li class="breadcrumb-item">Page</li>
+                        </ul>
+                    </div>
+                    <div class="page-header_left"></div>
+                </div>
+
+                <div class="card-box">
+                    <form action="">
+                        <div class="form-group">
+                            <label class="label" for="">Lable</label>
+                            <input type="text" placeholder="placeholder">
+                        </div>
+
+                         <div class="form-group">
+                            <label class="label" for="">number</label>
+                            <input type="number" placeholder="placeholder">
+                        </div>
+
+                         <div class="form-group">
+                            <label class="label" for="">Lable</label>
+                            <input type="file" placeholder="placeholder">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="label" for="">Lable</label>
+                            <div class="custom-file">
+                                <input type="file" placeholder="placeholder">
+                                <label class="label-custom-file">Chose file</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group has-success">
+                            <label class="label" for="">Lable</label>
+                            <div class="content-input">
+                                <input type="text" placeholder="placeholder">
+                                <span class="data">success</span>
+                            </div>
+                            <div class="feedback-input">Success! You've done it. </div>
+                        </div>
+
+                         <div class="form-group has-warning">
+                            <label class="label" for="">Lable</label>
+                            <div class="content-input">
+                                <input type="text" placeholder="placeholder">
+                                <span class="data">warning</span>
+                            </div>
+                            <div class="feedback-input">Success! You've done it. </div>
+                        </div>
+
+                         <div class="form-group has-danger">
+                            <label class="label" for="">Lable</label>
+                            <div class="content-input">
+                                <input type="text" placeholder="placeholder">
+                                <span class="data">danger</span>
+                            </div>
+                            <div class="feedback-input">Success! You've done it. </div>
+                        </div>
+
+                         <div class="form-group">
+                            <label class="label" for="">tags Input</label>
+                            <div class="tags-input" data-name="skills">
+                                <input type="text" placeholder="Enter Text">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!--============ footer ============-->
+    <footer class="section footer">
+        
+        <!-- Copy Right -->
+         <div class="copyright">
+            <p>
+                Copyright &copy; 2025 Bloggatr by AhmedMagdy. All Rights Reseved.
+            </p>
+         </div>
+    </footer>
+
+    <!--============ Back top ============-->
+    <button type="button" id="back-top-btn">
+        <i class="bx bx-up-arrow-alt"></i>
+    </button>
+
+
+    <!--============ Scripts ============-->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

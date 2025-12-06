@@ -1,0 +1,15 @@
+
+/* Card info */
+.card-box {
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--card-bg);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    padding: 15px 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+}

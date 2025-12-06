@@ -1,0 +1,49 @@
+/*--------------------------*\
+ # Variable
+/*--------------------------*/
+
+:root {
+    /* COLOR */
+    --gray-color: #616161;
+    --text-color: #505050;
+    --text-white: #fff;
+    --first-color: #003aae;
+    --first-color-alt: #3756f7;
+    --container-color: rgba(255, 255, 255, 0.8);
+    --light-gray-1: hsl(0, 0%, 80%);
+    --dark-blue: #191a1f;
+    --dark: #101010;
+    --blue: rgba(55, 86, 247, 0.7);
+    --jaguar: #292932;
+    --carbon: #333333;
+    --eclipse: #30313c;
+    --white: #fff;
+    --bg-color-white: #f5f5f5;
+    --bg-color-light: #e6ebf0;
+    --sidebar-bg: #fff;
+    --card-bg: #fdfcfc;
+
+    /* box shadw */
+    --box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+    /* Border */
+    --border-color: #d4d4d4;
+    --border-light: 1px solid rgba(0, 0, 0, 0.1);
+
+    /* Hover */
+    --dark-blue-hover: #1c1d22;
+    --white-hover: #fff;
+
+    /* Font Weight */
+    --fw-700: 700;
+    --fw-500: 500;
+    --fw-300: 300;
+
+    /* Font Famly */
+    --font-future: 'Futura PT', sans-serif;
+    --font-nunito: "Nunito", sans-serif;
+
+    /* spacing */
+    --section-padding: 50px;
+
+}

@@ -1,0 +1,80 @@
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+     transition: 0.3s;
+}
+
+.dropdown .btn-toggler {
+    font-size: 16px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.2s;
+    color: var(--text-color);
+     transition: 0.3s;
+}
+
+.dropdown .btn-toggler.icon {
+    font-size: 24px;
+}
+
+.dropdown > .btn-toggler::after {
+    content: '';
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid var(--text-color);
+    transition: transform 0.3s ease;
+    margin-left: auto;
+} 
+
+.right-sidbar .btn-toggler:hover::after {
+    border-top-color: inherit;
+}
+
+.dropdown.no-arrow {
+    padding-right: 0;
+}
+
+.dropdown.no-arrow > .btn-toggler::after {
+    display: none;
+}
+
+
+.dropdown.show > .btn-toggler::after {
+    transform: rotate(180deg);
+}
+
+
+
+.dropdown-list {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+      border-radius: 5px;
+    background-color: var(--bg-color-white);
+    box-shadow: var(--box-shadow);
+    min-width: 170px;
+    background-color: var(--bg-color-light);
+    z-index: 99999;
+}
+
+.dropdown.show .dropdown-list {
+    display: block;
+    overflow: hidden;
+}
+
+
+.dropdwon-item:hover {
+    background-color: var(--dark-blue-hover);
+    color: var(--text-white);
+}
+.dropdwon-item .dropdwon-link {
+    padding: 10px 20px;
+    font-size: 15px;
+     color: inherit;
+    text-align: start;
+    width: 100%;
+}

@@ -1,0 +1,30 @@
+/* ============ Base ============ */
+@import url('./base/font-google.css');
+@import url('./base/variable.css');
+@import url('./base/reused-style.css');
+
+/* ============ components ============ */
+@import url('./components/alert.css');
+@import url('./components/breadcrumb.css');
+@import url('./components/card-info.css');
+@import url('./components/dropdown.css');
+@import url('./components/form.css');
+@import url('./components/tags.css');
+@import url('./components/tabs.css');
+@import url('./components/show-messages.css');
+@import url('./components/cropper.css');
+
+
+
+/* ============ Layouts ============ */
+@import url('layouts/admin.css');
+@import url('layouts/login.css');
+
+/* ============ Pages ============ */
+@import url('./pages/dashboard.css');
+
+/* ============ Dashboard ============ */
+@import url('./pages/dashboard.css');
+
+/* ============ login ============ */
+@import url('./pages/login.css');
